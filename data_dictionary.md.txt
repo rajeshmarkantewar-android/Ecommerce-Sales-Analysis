@@ -1,0 +1,34 @@
+# E-Commerce Sales Dataset – Data Dictionary
+
+## Project Description
+This dataset contains e-commerce transaction details used to analyze sales, revenue, profit, customer purchasing behavior, and product performance.
+
+## Column Descriptions
+
+| Column Name | Description | Data Type |
+|---|---|---|
+| Order ID | Unique order identification number | Text |
+| Order Date | Date of order placement | Date |
+| Customer ID | Unique customer identification | Text |
+| Customer Name | Name of customer | Text |
+| Product Name | Name of purchased product | Text |
+| Category | Product category | Text |
+| Quantity | Number of items purchased | Integer |
+| Price | Price per item | Decimal |
+| Sales | Total sales amount | Decimal |
+| Profit | Profit earned from order | Decimal |
+| Region | Geographical sales region | Text |
+| Payment Mode | Payment method used | Text |
+
+## Purpose of Dataset
+- Analyze total sales and revenue.
+- Identify top-performing products.
+- Analyze category-wise performance.
+- Understand customer purchasing patterns.
+- Compare regional sales.
+- Evaluate business profitability.
+
+## Data Usage
+This dataset is used in Microsoft Excel, MySQL, Python, Tableau, and Power BI for data analysis and visualization.
+
+*Note: Update the column names and descriptions according to your actual dataset.*
